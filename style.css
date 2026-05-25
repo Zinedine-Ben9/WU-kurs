@@ -1,0 +1,142 @@
+/* Grundläggande styling */
+body {
+  margin: 0;
+  background-color: #f3f0ea;
+  color: rgb(40, 40, 40);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+.wrapper {
+  width: 92%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.site-header,
+.site-footer {
+  background-color: #1f2a44;
+  color: #ffffff;
+  padding: 1.5rem;
+}
+
+.site-header h1,
+.site-footer p,
+.panel h2,
+.panel h3 {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.site-header h1 {
+  margin: 0 0 10px 0;
+  font-size: 2rem;
+}
+
+.intro {
+  max-width: 70ch;
+  margin-bottom: 1rem;
+}
+
+.top-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.top-nav a {
+  color: #ffffff;
+  text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  padding: 0.5rem 0.9rem;
+  border-radius: 6px;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.top-nav a:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.8);
+}
+
+.panel {
+  background-color: #ffffff;
+  border: 1px solid #d6d0c7;
+  padding: 1.5rem;
+  margin: 1.75rem 0;
+  border-radius: 10px;
+}
+
+.hero {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.responsive-image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border: 2px solid black;
+  margin: 1rem 0;
+}
+
+/* Del 3: Box-modellen */
+.box-demo {
+  background-color: #d8ecff;
+  padding: 20px;
+  margin: 30px;
+  border: 2px solid black;
+  width: fit-content;
+}
+
+/* Del 4: Flexbox */
+.flex-layout {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 1.25rem;
+}
+
+.flex-card {
+  background-color: #f9fafc;
+  border: 1px solid #9aa7bd;
+  padding: 20px;
+  width: 280px;
+  border-radius: 8px;
+}
+
+/* Del 5: Grid */
+.grid-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 16px;
+  margin-top: 1.25rem;
+}
+
+.grid-card {
+  background-color: #eef5e8;
+  border: 1px solid #7e9c71;
+  padding: 24px;
+  text-align: center;
+  font-size: 1.05rem;
+  border-radius: 8px;
+}
+
+/* Extra responsivitet för liten skärm */
+@media (max-width: 700px) {
+  .grid-layout {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+  }
+
+  .site-header h1 {
+    font-size: 1.6rem;
+  }
+
+  .flex-card,
+  .grid-card,
+  .box-demo {
+    width: auto;
+    margin-left: 0;
+    margin-right: 0;
+  }
+}
